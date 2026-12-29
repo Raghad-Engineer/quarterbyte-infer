@@ -39,5 +39,4 @@ Neuron 2 | FP32: 0.3605 | INT8: 0.3600 | AbsErr: 0.0005
 Weight RAM saved: 48B -> 12B (75% reduction)
 ```
 
-## License
-Released under the [MIT License](LICENSE).
+
